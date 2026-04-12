@@ -60,3 +60,13 @@ UC5: Send Management Alerts
 * [FR5.2](https://github.com/bclapp94/CS690-FinalProject/issues/11) (Medium): Alerts shall be visually distinct from other notifications.
 * NFR5.1 (High): Alerts shall be delivered within 5 seconds of posting.
 
+Note: Any requirements labeled with (High) are the backbone to this program being successful, following closely to what the client requested. Any of the others add useful functionality that will improve the overall user experience, but those can be added in future updates. For now, focusing solely on the core features is a must.
+
+### Constraints
+* The UI will be console-based.
+* You have to use the latest version of dotnet.
+
+### Prototype
+<img width="515" height="538" alt="image" src="https://github.com/user-attachments/assets/9b653581-6ab8-41df-9613-b4346c8495ee" />
+
+
