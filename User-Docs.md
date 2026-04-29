@@ -1,5 +1,3 @@
-# CommunityApp — User Guide
-
 ## Overview
 
 CommunityApp is a command-line community management tool. It lets residents post announcements, create events, and sign up for scheduled activities — all from an interactive terminal menu.
