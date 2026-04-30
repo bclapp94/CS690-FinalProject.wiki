@@ -27,11 +27,15 @@ When the application starts you are presented with a **Login** screen. Use the a
 
 ## Main Menu
 
-After logging in you will see the latest announcement (if any), then a menu:
+After logging in you will see:
+- An **upcoming event reminder** banner (if you have any attended events starting within the next 7 days)
+- The **latest announcement** (if any)
+- The main menu
 
 ```
 <Your Name> (<Role>) — What would you like to do?
   > Create Announcement
+    View Announcements
     Add Event
     View Events
     Logout
@@ -43,6 +47,7 @@ Navigate with the **arrow keys** and confirm with **Enter**.
 | Option              | Description                                   |
 |---------------------|-----------------------------------------------|
 | Create Announcement | Post a community announcement                 |
+| View Announcements  | Browse announcements, optionally by category  |
 | Add Event           | Schedule a new community event                |
 | View Events         | Browse and interact with upcoming events      |
 | Logout              | Return to the login screen                    |
@@ -55,12 +60,24 @@ Navigate with the **arrow keys** and confirm with **Enter**.
 1. Select **Create Announcement** from the main menu.
 2. Enter a **title** (required).
 3. Enter a **body** (required).
-4. If your role is **Admin** or **Manager**, choose the announcement type:
-   - `Normal` — a standard community post.
-   - `AdminAlert` — displayed in red; reserved for urgent notices.
+4. Select an **announcement type**:
+   - `Normal` — a standard community post
+   - `LostAndFound` — lost or found items in the community
+   - `ForSale` — items a resident wants to sell
+   - `Maintenance` — planned maintenance or service outages
+   - `Community` — general community news
+   - `AdminAlert` — urgent alert displayed in red (**Admin / Manager only**)
 5. Confirm with **Y** to post, or **N** to cancel.
 
-The most recent announcement is always shown at the top of the main menu.
+The most recent announcement is always shown at the top of the main menu, color-coded by type.
+
+---
+
+## Viewing Announcements
+
+1. Select **View Announcements** from the main menu.
+2. Choose a **filter**: `All`, `Normal`, `Admin Alert`, `Lost & Found`, `For Sale`, `Maintenance`, `Community`, or `← Back`.
+3. Announcements are shown newest-first, each in a color-coded panel with its timestamp and type.
 
 ---
 
@@ -94,11 +111,11 @@ The most recent announcement is always shown at the top of the main menu.
 
 ## Roles
 
-| Role     | Create Announcements | Set AdminAlert | Add Events | View Events |
-|----------|----------------------|----------------|------------|-------------|
-| Resident | Yes (Normal only)    | No             | Yes        | Yes         |
-| Manager  | Yes                  | Yes            | Yes        | Yes         |
-| Admin    | Yes                  | Yes            | Yes        | Yes         |
+| Role     | Create Announcements        | Set AdminAlert | Add Events | View Events |
+|----------|-----------------------------|----------------|------------|-------------|
+| Resident | Yes (all except AdminAlert) | No             | Yes        | Yes         |
+| Manager  | Yes                         | Yes            | Yes        | Yes         |
+| Admin    | Yes                         | Yes            | Yes        | Yes         |
 
 ---
 
